@@ -1,0 +1,4 @@
+name,password,email,failed_login_attempts,logged_in,role
+root,root123,root@example.com,0,False,admin
+admin,admin123,admin@example.com,0,False,admin
+user1,user123,user1@example.com,0,False,user

@@ -1,0 +1,6 @@
+streamlit
+pandas
+pillow
+seaborn
+matplotlib
+numpy
